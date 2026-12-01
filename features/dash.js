@@ -1,4 +1,41 @@
 
+const greet = document.getElementById("msgGreet");
+
+greet.textContent = "Hello, welcome to your dashboard!";
+
+const cards = document.querySelectorAll(".card");
+
+console.log(cards.length);
+cards.forEach((card, index) => {
+    card.textContent = `Card ${index + 1}`;
+});
+
+cards[0].classList.add("highlight");
+
+const btn = document.getElementById("btn");
+btn.addEventListener("click", () => {
+    alert("Button clicked!");
+});
+
+const lists = document.querySelectorAll("li");
+console.log(lists.length);
+// lists.forEach((list) => {
+//     list.addEventListener("click", () => {
+//         alert(`You clicked on ${list.textContent}`);
+//     });
+// });
+
+const li = document.createElement("li");
+li.textContent = "New Item";
+li.classList.add("item");
+console.log(li);
+
+// lists[0].appendChild(li);
+lists[0].prepend(li);
+
+li.remove();
+
+
 //Declaration and initialization
 const studentName = "Alaba Akinyemi";
 let webCurrency = "$";
